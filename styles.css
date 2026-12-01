@@ -1,0 +1,11 @@
+nav ul{
+    display: flex;
+    position: sticky;
+    list-style: none;
+    gap: 20px;
+    justify-content: center;
+}
+body{
+    text-align: center;
+    align-items: center;
+}
