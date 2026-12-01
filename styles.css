@@ -5,7 +5,7 @@ nav ul{
     gap: 20px;
     justify-content: center;
 }
-body{
+.pagina-con-estilo{
     text-align: center;
     align-items: center;
 }
