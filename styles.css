@@ -14,3 +14,9 @@ footer{
     position:fixed;
     right: 0;
 }
+#skills{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+}
